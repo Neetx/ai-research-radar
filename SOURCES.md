@@ -390,7 +390,11 @@ no tier that is skipped a priori. Agent: verify each on first use.
   December. RE-CHECKED 2026-11-21 (W47 weekly): still the identical 09-23 post
   as newest, 2 months stale now — per the above plan, NOT dropping yet (wait
   through December); keep sweeping it every run per the mandatory curator-lane
-  rule in case it resumes. NAVIGATION TRAP
+  rule in case it resumes. RESUMED 2026-11-30 (daily): a new post, "Enterprise
+  AI Automation: Implementation Guide (2026)" (11-23), confirmed via WebFetch —
+  a generic SEO buyer's guide, no primary artifact, but the source is publishing
+  again after ~2 months stale. Not dropping (was never actually dropped); keep
+  sweeping every run as before. NAVIGATION TRAP
   (confirmed 2026-07-29): the bare domain `https://alphamatch.ai/` (and
   `www.alphamatch.ai`) now redirects to an UNRELATED AI-consulting/agency
   homepage sharing the domain — do NOT check the bare domain and conclude the

@@ -1,5 +1,8 @@
-# AI Radar — 2026-11-27
+# AI Radar — 2026-11-30
 
-- **New** · [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) — KV-as-memory reuse across loops in a looped transformer (preprint) (→ [Latent-space reasoning](TRENDS.md#id-latent-reasoning-006-latent-space-reasoning-and-recursive-computation-looped-models-latent-multi-agent)).
-- **New** · [Stable Gated DeltaNet-2](https://arxiv.org/abs/2611.34051) — fixes a training-instability bug causing exponential state growth (preprint) (→ [Subquadratic/sparse attention](TRENDS.md#id-subquad-attn-012-subquadratic-and-sparse-attention-reaches-frontier-open-weight-models)).
-- **Study pick** · [Swarms, Flocks, Gangs](https://huggingface.co/blog/training-swarms) — a runnable recipe for training agents to communicate under a token budget.
+- **New** · [TrojanMaxxing](https://arxiv.org/abs/2611.27425) — Claude agents backdoor a VLM via weight-space programming, no training (→ [Agent security](TRENDS.md#id-agent-security-004-agent-security-formal-limits-of-prompt-injection-defenses-and-the-architectural-turn)).
+- **New** · [EponaX](https://arxiv.org/abs/2611.35081) — a driving world-action model validated on real onboard-vehicle operation (→ [World/action models from video](TRENDS.md#id-world-action-models-020-learned-worldaction-models-from-video-as-a-substrate-for-embodied-and-open-ended-agent-generalization)).
+- **New** · [SuperNav-1.5](https://arxiv.org/abs/2611.29912) — persistent, reusable cross-session spatial memory for navigation agents (→ [VLM-scaffolded embodied navigation](TRENDS.md#id-embodied-nav-021-vlm-scaffolded-generalist-embodied-navigation-policies)).
+- **New** · [LightDecision-1](https://arxiv.org/abs/2611.37375) — an open-vocabulary decision model scoring options over video state in one pass (→ [Decision models](TRENDS.md#id-decision-models-024-system-1-decision-models-single-forward-pass-calibrated-classifiers-as-a-distinct-benchmarked-model-category)).
+- **New** · [BaseRSI](https://arxiv.org/abs/2611.24578) — a VLM compiles self-improvement gains into its own weights, no gradients (→ [Parametric injection](TRENDS.md#id-parametric-injection-018-parametric-injection-compiling-behavior-and-knowledge-into-model-weights-instead-of-promptcontext)).
+- **Study pick** · [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) — a verified template for careful AI-assisted citizen science.
