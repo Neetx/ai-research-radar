@@ -3,11 +3,11 @@
 ![trends](https://img.shields.io/badge/trends-24-3266ad?style=flat-square)
 ![accelerating](https://img.shields.io/badge/accelerating-12-e8590c?style=flat-square)
 ![watchlist](https://img.shields.io/badge/watchlist-10-6c757d?style=flat-square)
-![updated](https://img.shields.io/badge/updated-2026--12--04-2f9e44?style=flat-square)
+![updated](https://img.shields.io/badge/updated-2026--12--05-2f9e44?style=flat-square)
 
 Tracks AI-ecosystem trends (research + engineering) and curates a study shelf for an AI researcher / AI-systems engineer who works with AI daily — generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-12-04):** Alibaba shipped [Qwen4-35B-A3B](https://huggingface.co/blog/qwen4), a hybrid Gated-DeltaNet/sparse-attention open-weight MoE, hitting both [subquadratic/sparse attention](TRENDS.md#id-subquad-attn-012-subquadratic-and-sparse-attention-reaches-frontier-open-weight-models) and [small/CPU-first models](TRENDS.md#id-small-cpu-models-008-small-and-1-bit-models-cpu-first-and-on-device-inference). [VLM-scaffolded embodied navigation](TRENDS.md#id-embodied-nav-021-vlm-scaffolded-generalist-embodied-navigation-policies) gained two independent entrants the same day: NVIDIA's [Alpamayo 2 Edge](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/) and AI2's [Molmo 3](https://huggingface.co/blog/allenai/molmo3). [Multi-agent engineering](TRENDS.md#id-multi-agent-eng-009-multi-agent-engineering-becomes-product-surface-teams-workflows-a2a) was rescued from a 16-day quiet window by [Code as Orchestration](https://arxiv.org/abs/2612.03504). [World/action models](TRENDS.md#id-world-action-models-020-learned-worldaction-models-from-video-as-a-substrate-for-embodied-and-open-ended-agent-generalization) gained [Seoul World Model 2](https://arxiv.org/abs/2612.05086), an agentic viewpoint-planning layer over a real-city world model.
+**Since last scan (2026-12-05, weekly recalibration):** [Small / CPU-first models](TRENDS.md#id-small-cpu-models-008-small-and-1-bit-models-cpu-first-and-on-device-inference) confidence raised to HIGH — a sustained, multi-month run of established-lab entrants (AI2, Alibaba Qwen, Meta, Hugging Face, Liquid AI) now clears the authoritative-primaries bar. No new stage moves this week; the 4 standing mainstreaming-gate re-checks ([small/CPU-first](TRENDS.md#id-small-cpu-models-008-small-and-1-bit-models-cpu-first-and-on-device-inference), [multi-agent engineering](TRENDS.md#id-multi-agent-eng-009-multi-agent-engineering-becomes-product-surface-teams-workflows-a2a), [world/action models](TRENDS.md#id-world-action-models-020-learned-worldaction-models-from-video-as-a-substrate-for-embodied-and-open-ended-agent-generalization), [deployment-grounded agent eval](TRENDS.md#id-agent-eval-014-deployment-grounded-agent-evaluation-long-horizon-real-session-benchmarks-beyond-static-leaderboards)) held steady.
 
 ## ⭐ Pinned topics
 
@@ -73,4 +73,4 @@ Unverified intake, not evidence — link only, no individuals named:
 
 ## Output map
 
-[Full ledger](TRENDS.md) · [watchlist (~11 items)](TRENDS.md#observation_queue) · [reports](reports/) ([latest daily](reports/2026-12-04.md)) · weekly: [latest](reports/weekly/2026-W48.md) · [agent guide](AGENTS.md) · [sources registry](SOURCES.md)
+[Full ledger](TRENDS.md) · [watchlist (~11 items)](TRENDS.md#observation_queue) · [reports](reports/) ([latest daily](reports/2026-12-04.md)) · weekly: [latest](reports/weekly/2026-W49.md) · [agent guide](AGENTS.md) · [sources registry](SOURCES.md)
