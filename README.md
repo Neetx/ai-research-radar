@@ -2,12 +2,12 @@
 
 ![trends](https://img.shields.io/badge/trends-24-3266ad?style=flat-square)
 ![accelerating](https://img.shields.io/badge/accelerating-12-e8590c?style=flat-square)
-![watchlist](https://img.shields.io/badge/watchlist-11-6c757d?style=flat-square)
-![updated](https://img.shields.io/badge/updated-2026--12--11-2f9e44?style=flat-square)
+![watchlist](https://img.shields.io/badge/watchlist-10-6c757d?style=flat-square)
+![updated](https://img.shields.io/badge/updated-2026--12--12-2f9e44?style=flat-square)
 
 Tracks AI-ecosystem trends (research + engineering) and curates a study shelf for an AI researcher / AI-systems engineer who works with AI daily — generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-12-11):** [Agent security: architectural turn](TRENDS.md#id-agent-security-004-agent-security-formal-limits-of-prompt-injection-defenses-and-the-architectural-turn) added a hidden, [no-opt-out AI-agent instruction block GitLab ships to every self-hosted instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) on 19.2+. [AI agents doing open-ended research](TRENDS.md#id-agentic-ai-research-019-ai-agents-conducting-open-ended-aiscientific-research-measuring-and-building-for-autonomous-discovery) added the [Horizon Labs case study](https://horizon-labs.ai), a self-published account of an autonomous agent that shipped 38 open models over 7 weeks. [Diffusion language models](TRENDS.md#id-diffusion-lm-013-diffusion-language-models-reach-open-weights-production-scale) added Zyphra's [ZAYA1.5-8B-Diffusion](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion), a diffusion-draft/autoregressive-verify hybrid cutting decode latency up to 2.1x. [Deployment-grounded agent eval](TRENDS.md#id-agent-eval-014-deployment-grounded-agent-evaluation-long-horizon-real-session-benchmarks-beyond-static-leaderboards) added BAIR's [FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/03/fcs2/), a strict-pass benchmark built by deleting a published paper's contribution and asking an agent to beat the authors.
+**Since last scan (2026-12-11):** Weekly recalibration (2026-W50) — no new evidenced primaries since the last daily; dormancy-watch searches on [MCP](TRENDS.md#id-mcp-standard-001-mcp-as-the-standard-integration-layer-for-agents-stateless-core-apps-tasks), [decentralized multi-agent coordination](TRENDS.md#id-decentralized-mas-022-decentralized-multi-agent-coordination-without-a-central-orchestrator) and [remote agent sandboxes](TRENDS.md#id-agent-sandbox-007-remote-sandboxes-as-the-execution-layer-for-agents) (all 17-18 days quiet) turned up nothing beyond SEO/comparator noise. The stale [11-27 queue cohort](TRENDS.md#observation_queue) was dropped (no recurrence) and the [study shelf](TRENDS.md#study_shelf) pruned to its 30-day window.
 
 ## ⭐ Pinned topics
 
@@ -73,4 +73,4 @@ Unverified intake, not evidence — link only, no individuals named:
 
 ## Output map
 
-[Full ledger](TRENDS.md) · [watchlist (~11 items)](TRENDS.md#observation_queue) · [reports](reports/) ([latest daily](reports/2026-12-11.md)) · weekly: [latest](reports/weekly/2026-W49.md) · [agent guide](AGENTS.md) · [sources registry](SOURCES.md)
+[Full ledger](TRENDS.md) · [watchlist (~10 items)](TRENDS.md#observation_queue) · [reports](reports/) ([latest daily](reports/2026-12-11.md)) · weekly: [latest](reports/weekly/2026-W50.md) · [agent guide](AGENTS.md) · [sources registry](SOURCES.md)
