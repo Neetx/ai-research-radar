@@ -35,7 +35,13 @@ attention in this run — not only its sources' CHECK. Start the triage with the
 FEWEST routed items over the last 7 days of reports, and give every axis its own triage pass
 before working through any single source's batch: a high-volume axis or producer must not consume
 the run. The report carries one line per axis (`Axis <n> <name>: <items routed> — <what, or
-"nothing new">`), even when empty. An axis with zero routed items for 3 consecutive dailies is
+"nothing new">`), even when empty. A hardware-vendor capability item that lands as EVIDENCE on
+another axis's trend (e.g. a new accelerator enabling a decision-model, embodied-nav, or
+small-model claim) is additionally counted under axis6 in the `Axes:` block — axis6's count
+tracks ATTENTION PAID to the hardware dimension, which is coupled-to-the-axes by its own
+definition (AGENTS.md §6), not which single trend absorbed the evidence line; the evidence
+itself still lands on exactly one trend, only the `Axes:` block's tally double-counts for this
+one axis (amendment W49-P1, applied 2026-12-12 W50). An axis with zero routed items for 3 consecutive dailies is
 flagged UNDER FLOOR in the report; the weekly decides whether that is real silence or crowding-out
 (probe its venues as in the DORMANCY PROBE).
 
