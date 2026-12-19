@@ -2,12 +2,12 @@
 
 ![trends](https://img.shields.io/badge/trends-24-3266ad?style=flat-square)
 ![accelerating](https://img.shields.io/badge/accelerating-12-e8590c?style=flat-square)
-![watchlist](https://img.shields.io/badge/watchlist-11-6c757d?style=flat-square)
-![updated](https://img.shields.io/badge/updated-2026--12--18-2f9e44?style=flat-square)
+![watchlist](https://img.shields.io/badge/watchlist-8-6c757d?style=flat-square)
+![updated](https://img.shields.io/badge/updated-2026--12--19-2f9e44?style=flat-square)
 
 Tracks AI-ecosystem trends (research + engineering) and curates a study shelf for an AI researcher / AI-systems engineer who works with AI daily — generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-12-18):** [Mistral's NemoChonk Nano/Flash](https://mistral.ai/news/mistral-5/), co-developed with NVIDIA, joins the [open-weight wave](TRENDS.md#id-open-weight-003-open-weight-wave-frontier-scale-moe-released-at-high-cadence-across-labs) at a materially smaller/more efficient scale than Mistral Large 4. [MCP](TRENDS.md#id-mcp-standard-001-mcp-as-the-standard-integration-layer-for-agents-stateless-core-apps-tasks) gained a 7th Tier-1 SDK ([Swift](https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/)) and a new agent-Skills supply-chain-security spec from [NVIDIA](https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/). [Decision models](TRENDS.md#id-decision-models-024-system-1-decision-models-single-forward-pass-calibrated-classifiers-as-a-distinct-benchmarked-model-category) got their first quantified adoption-share figure via [NVIDIA's Nemotron 3.5 Decision launch](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/) (20%+ of OpenRouter requests). [Parametric injection](TRENDS.md#id-parametric-injection-018-parametric-injection-compiling-behavior-and-knowledge-into-model-weights-instead-of-promptcontext) gained a major-lab attack/defense pairing: [Claude Opus 5.5 stripping model refusals via weight edits, with a training-based defense that still holds](https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/).
+**Since last scan (2026-12-19):** A quiet recalibration week — no new trend evidence or stage moves beyond the 12-18 daily digest below. The oldest watchlist items were cleared: [MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)'s open weights are still unshipped, and AMD's experimental ["Loom" inference stack](https://github.com/ROCm/hrx-system/releases/tag/v0.2.0) now has a located primary but stays below the trend bar. Carried from 12-18: [Mistral's NemoChonk Nano/Flash](https://mistral.ai/news/mistral-5/) joins the [open-weight wave](TRENDS.md#id-open-weight-003-open-weight-wave-frontier-scale-moe-released-at-high-cadence-across-labs); [MCP](TRENDS.md#id-mcp-standard-001-mcp-as-the-standard-integration-layer-for-agents-stateless-core-apps-tasks) gained a 7th Tier-1 SDK ([Swift](https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/)); [decision models](TRENDS.md#id-decision-models-024-system-1-decision-models-single-forward-pass-calibrated-classifiers-as-a-distinct-benchmarked-model-category) got their first quantified adoption-share figure via [NVIDIA's Nemotron 3.5 Decision launch](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/).
 
 ## ⭐ Pinned topics
 
@@ -73,4 +73,4 @@ Unverified intake, not evidence — link only, no individuals named:
 
 ## Output map
 
-[Full ledger](TRENDS.md) · [watchlist (~11 items)](TRENDS.md#observation_queue) · [reports](reports/) ([latest daily](reports/2026-12-18.md)) · weekly: [latest](reports/weekly/2026-W50.md) · [agent guide](AGENTS.md) · [sources registry](SOURCES.md)
+[Full ledger](TRENDS.md) · [watchlist (~8 items)](TRENDS.md#observation_queue) · [reports](reports/) ([latest daily](reports/2026-12-18.md)) · weekly: [latest](reports/weekly/2026-W51.md) · [agent guide](AGENTS.md) · [sources registry](SOURCES.md)
