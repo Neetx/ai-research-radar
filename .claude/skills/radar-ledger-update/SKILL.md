@@ -28,6 +28,10 @@ structure is a contract.
   trend's `notes` field ONLY when it binds a future run — do not let it balloon the evidence
   bullet itself. (Amendment W43-P2, applied 2026-10-31 W44 — motivated by the log-verbosity
   metric in `logs/calibration.md`; does not relax the 10-evidence-item cap or any hard rule.)
+  MANDATORY SELF-CHECK (amendment W51-P2, applied 2026-12-26 W52): before committing a new
+  evidence bullet, count its approximate word length; if it runs over roughly 150 words, cut it
+  down to the artifact + the independence/routing call + the cap-rotation note before appending,
+  moving any extended reasoning or cross-trend framing to the trend's `notes` field instead.
 
 ## Rules
 
