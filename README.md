@@ -1,13 +1,13 @@
 # AI Radar
 
 ![trends](https://img.shields.io/badge/trends-24-3266ad?style=flat-square)
-![accelerating](https://img.shields.io/badge/accelerating-12-e8590c?style=flat-square)
+![accelerating](https://img.shields.io/badge/accelerating-11-e8590c?style=flat-square)
 ![watchlist](https://img.shields.io/badge/watchlist-11-6c757d?style=flat-square)
-![updated](https://img.shields.io/badge/updated-2026--12--25-2f9e44?style=flat-square)
+![updated](https://img.shields.io/badge/updated-2026--12--26-2f9e44?style=flat-square)
 
 Tracks AI-ecosystem trends (research + engineering) and curates a study shelf for an AI researcher / AI-systems engineer who works with AI daily — generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-12-25):** NVIDIA shipped [Dory2.0](https://research.nvidia.com/labs/nemotron/dory2.0/), an open-weight looped model whose SAME checkpoint serves 1-4 compute budgets per request via a dynamic loop count, on [latent-space reasoning](TRENDS.md#id-latent-reasoning-006-latent-space-reasoning-and-recursive-computation-looped-models-latent-multi-agent). A dense four-domain Google disclosure — [a quantum-memory proof, protein-structure gains, enzyme engineering and simulation-engine speedups](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) — extended [AI agents doing open-ended research](TRENDS.md#id-agentic-ai-research-019-ai-agents-conducting-open-ended-aiscientific-research-measuring-and-building-for-autonomous-discovery). [ReSink](https://arxiv.org/abs/2612.32186) diagnosed and fixed a hybrid-attention KV-eviction failure mode on [subquadratic/sparse attention](TRENDS.md#id-subquad-attn-012-subquadratic-and-sparse-attention-reaches-frontier-open-weight-models). Two backfilled trellis-coding primaries (MiSTiQ, CPTC) closed a ~5-week capture gap on [ultra-low-bit quantization](TRENDS.md#id-lowbit-quant-011-ultra-low-bit-quantization-vector-and-trellis-coding-for-weights-and-kv-cache).
+**Since last scan (2026-12-26):** [Ultra-low-bit quantization](TRENDS.md#id-lowbit-quant-011-ultra-low-bit-quantization-vector-and-trellis-coding-for-weights-and-kv-cache) moved to dormant after a dedicated rescue search found nothing new since Dec 5 (pinned, so it stays on the board and reactivates on any new primary). [Agent System Gödel Machine](https://arxiv.org/abs/2612.12732) resolved a standing queue item into evidence on [decentralized multi-agent coordination](TRENDS.md#id-decentralized-mas-022-decentralized-multi-agent-coordination-without-a-central-orchestrator). [Agent payments (x402)](TRENDS.md#id-agent-payments-023-agent-payments-http-402-based-machine-to-machine-micropayment-infrastructure) stays dormant at 44 days — one day short of the 45-day archive line — after a fresh probe of its own evidence channels found nothing; the archive call is deferred to next week.
 
 ## ⭐ Pinned topics
 
@@ -16,11 +16,11 @@ Tracks AI-ecosystem trends (research + engineering) and curates a study shelf fo
 | ⭐ [Latent-space reasoning](TRENDS.md#id-latent-reasoning-006-latent-space-reasoning-and-recursive-computation-looped-models-latent-multi-agent) | 📈 accelerating | [2026-12-23](https://blog.vllm.ai/blog/2026-12-23-glm54-day0) |
 | ⭐ [Small / CPU-first models](TRENDS.md#id-small-cpu-models-008-small-and-1-bit-models-cpu-first-and-on-device-inference) | 📈 accelerating | [2026-12-21](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) |
 | ⭐ [Latent-space communication](TRENDS.md#id-latent-comm-010-latent-space-communication-between-models-cache-to-cache-latent-collaboration) | 🌱 emerging | [2026-12-10](https://www.mint.security/blog/coordination-without-words-latent-communication-between-agents-and-what-it-means-for-agent-security) |
-| ⭐ [Ultra-low-bit quantization](TRENDS.md#id-lowbit-quant-011-ultra-low-bit-quantization-vector-and-trellis-coding-for-weights-and-kv-cache) | 📈 accelerating | [2026-12-05](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
+| ⭐ [Ultra-low-bit quantization](TRENDS.md#id-lowbit-quant-011-ultra-low-bit-quantization-vector-and-trellis-coding-for-weights-and-kv-cache) | 💤 dormant | [2026-12-05](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
 
 ## Trends
 
-🌱 3 · 📈 12 · 🚀 0 · 🌊 0 · 🏔 7 · 📉 0 · 💤 2
+🌱 3 · 📈 11 · 🚀 0 · 🌊 0 · 🏔 7 · 📉 0 · 💤 3
 
 | trend | stage | latest signal |
 |---|---|---|
@@ -35,7 +35,6 @@ Tracks AI-ecosystem trends (research + engineering) and curates a study shelf fo
 | [World/action models from video](TRENDS.md#id-world-action-models-020-learned-worldaction-models-from-video-as-a-substrate-for-embodied-and-open-ended-agent-generalization) | 📈 accelerating | [2026-12-10](https://arxiv.org/abs/2612.00978) |
 | [On-policy distillation](TRENDS.md#id-on-policy-distill-016-on-policy-distillation-as-the-post-training-method-for-reasoning-and-agentic-llms) | 📈 accelerating | [2026-12-08](https://arxiv.org/abs/2611.34397) |
 | [Verifiable RL environments](TRENDS.md#id-rl-env-005-verifiable-rl-environments-as-an-infrastructure-category-for-agent-training) | 📈 accelerating | [2026-12-07](https://vllm.ai/blog/2026-12-07-sleep-whole-gpu) |
-| ⭐ [Ultra-low-bit quantization](TRENDS.md#id-lowbit-quant-011-ultra-low-bit-quantization-vector-and-trellis-coding-for-weights-and-kv-cache) | 📈 accelerating | [2026-12-05](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
 | [Dense credit assignment for agentic RL](TRENDS.md#id-agentic-rl-credit-017-dense-credit-assignment-and-process-supervision-for-long-horizon-agentic-rl-beyond-sparse-outcome-rewards) | 🌱 emerging | [2026-12-23](https://arxiv.org/abs/2612.33075) |
 | [Deployment-grounded agent eval](TRENDS.md#id-agent-eval-014-deployment-grounded-agent-evaluation-long-horizon-real-session-benchmarks-beyond-static-leaderboards) | 🌱 emerging | [2026-12-16](https://arxiv.org/abs/2612.27331) |
 | ⭐ [Latent-space communication](TRENDS.md#id-latent-comm-010-latent-space-communication-between-models-cache-to-cache-latent-collaboration) | 🌱 emerging | [2026-12-10](https://www.mint.security/blog/coordination-without-words-latent-communication-between-agents-and-what-it-means-for-agent-security) |
@@ -47,6 +46,7 @@ Tracks AI-ecosystem trends (research + engineering) and curates a study shelf fo
 | [Decision models](TRENDS.md#id-decision-models-024-system-1-decision-models-single-forward-pass-calibrated-classifiers-as-a-distinct-benchmarked-model-category) | 🏔 mainstreaming | [2026-12-21](https://vllm.ai/blog/2026-12-21-vllm-sr-recipes) |
 | [Diffusion language models](TRENDS.md#id-diffusion-lm-013-diffusion-language-models-reach-open-weights-production-scale) | 🏔 mainstreaming | [2026-12-11](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion) |
 | [VLM-scaffolded embodied navigation](TRENDS.md#id-embodied-nav-021-vlm-scaffolded-generalist-embodied-navigation-policies) | 💤 dormant | [2026-12-03](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/) |
+| ⭐ [Ultra-low-bit quantization](TRENDS.md#id-lowbit-quant-011-ultra-low-bit-quantization-vector-and-trellis-coding-for-weights-and-kv-cache) | 💤 dormant | [2026-12-05](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) |
 | [Agent payments (x402)](TRENDS.md#id-agent-payments-023-agent-payments-http-402-based-machine-to-machine-micropayment-infrastructure) | 💤 dormant | [2026-11-12](https://agenticcommerceatlas.com/examples/brave-search-api-x402) |
 
 ## Worth studying
@@ -68,9 +68,9 @@ Tracks AI-ecosystem trends (research + engineering) and curates a study shelf fo
 
 Unverified intake, not evidence — link only, no individuals named:
 
-- [Hacker News](https://hn.algolia.com/api/v1/search?tags=front_page)'s front page today (quiet, Christmas Day) led with policy coverage of [open-source-AI advocacy groups organizing around pending legislation](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight), including a note that Hugging Face's sale to Nvidia is under antitrust scrutiny — a structural/business development, not a capability artifact.
+- [Hacker News](https://hn.algolia.com/api/v1/search?tags=front_page)'s front page led with policy coverage of [open-source-AI advocacy groups organizing around pending legislation](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight), including a note that Hugging Face's sale to Nvidia is under antitrust scrutiny — a structural/business development, not a capability artifact.
 - A recurring community thread continues reacting to Anthropic's pretraining-research safeguards and the Opus/Sonnet 5.6 release with overblocking complaints — the safeguards themselves are verified evidence, the reaction threads are not.
 
 ## Output map
 
-[Full ledger](TRENDS.md) · [watchlist (~11 items)](TRENDS.md#observation_queue) · [reports](reports/) ([latest daily](reports/2026-12-25.md)) · weekly: [latest](reports/weekly/2026-W51.md) · [agent guide](AGENTS.md) · [sources registry](SOURCES.md)
+[Full ledger](TRENDS.md) · [watchlist (~11 items)](TRENDS.md#observation_queue) · [reports](reports/) ([latest daily](reports/2026-12-25.md)) · weekly: [latest](reports/weekly/2026-W52.md) · [agent guide](AGENTS.md) · [sources registry](SOURCES.md)
