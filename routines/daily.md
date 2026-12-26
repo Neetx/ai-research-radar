@@ -41,7 +41,11 @@ small-model claim) is additionally counted under axis6 in the `Axes:` block — 
 tracks ATTENTION PAID to the hardware dimension, which is coupled-to-the-axes by its own
 definition (AGENTS.md §6), not which single trend absorbed the evidence line; the evidence
 itself still lands on exactly one trend, only the `Axes:` block's tally double-counts for this
-one axis (amendment W49-P1, applied 2026-12-12 W50). An axis with zero routed items for 3 consecutive dailies is
+one axis (amendment W49-P1, applied 2026-12-12 W50). A small/efficient-model item whose evidence
+line fires on another axis (most often axis5/open-weight) is ALSO dual-counted under axis3 in the
+`Axes:` block, the same convention W49-P1 established for axis6/hardware-coupled items, so axis3's
+own attention stays visible even when its artifacts land as a facet of a denser open-weight
+release (amendment W51-P1, applied 2026-12-26 W52). An axis with zero routed items for 3 consecutive dailies is
 flagged UNDER FLOOR in the report; the weekly decides whether that is real silence or crowding-out
 (probe its venues as in the DORMANCY PROBE).
 
