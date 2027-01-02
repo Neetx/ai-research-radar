@@ -2,12 +2,12 @@
 
 ![trends](https://img.shields.io/badge/trends-24-3266ad?style=flat-square)
 ![accelerating](https://img.shields.io/badge/accelerating-12-e8590c?style=flat-square)
-![watchlist](https://img.shields.io/badge/watchlist-11-6c757d?style=flat-square)
-![updated](https://img.shields.io/badge/updated-2027--01--01-2f9e44?style=flat-square)
+![watchlist](https://img.shields.io/badge/watchlist-15-6c757d?style=flat-square)
+![updated](https://img.shields.io/badge/updated-2027--01--02-2f9e44?style=flat-square)
 
 Tracks AI-ecosystem trends (research + engineering) and curates a study shelf for an AI researcher / AI-systems engineer who works with AI daily — generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2027-01-01):** [Open-weight frontier MoE wave](TRENDS.md#id-open-weight-003-open-weight-wave-frontier-scale-moe-released-at-high-cadence-across-labs) gained a brand-new 18th+ lab: River AI's [River-1-Base](https://river.ai/river-1-base), a 2.66T-total/52.8B-active open-weight MoE with "Engram" conditional-memory tables. [MCP as the standard integration layer](TRENDS.md#id-mcp-standard-001-mcp-as-the-standard-integration-layer-for-agents-stateless-core-apps-tasks) gained Hugging Face's [Agentic Resource Discovery 1.0 and Banyan](https://huggingface.co/blog/agentic-resource-discovery), extending the discovery layer from tools/skills to 125,000+ open public-data variables. [Decentralized multi-agent coordination](TRENDS.md#id-decentralized-mas-022-decentralized-multi-agent-coordination-without-a-central-orchestrator) was rescued from dormancy by [SMAT](https://arxiv.org/abs/2612.34628), where every team member holds equal authority to shape the team rather than a fixed designer or orchestrator. ⭐ [Small / CPU-first models](TRENDS.md#id-small-cpu-models-008-small-and-1-bit-models-cpu-first-and-on-device-inference) gained [llama.cpp v1.3.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0)'s native BitNet b1.58 2B4T support and disk-backed MoE expert caching.
+**Since last scan (2027-01-01):** [Agent payments (x402)](TRENDS.md#id-agent-payments-023-agent-payments-http-402-based-machine-to-machine-micropayment-infrastructure) was rescued from dormancy this weekly recalibration: [C Research's independent on-chain audit](https://cresearch.jp/en/themes/agentic-economy) resolves the contested "211M/$44M" adoption figure, finding durable demand closer to ~$6,464/day once campaigns and circular flows are excluded, while [AWS extended Bedrock AgentCore payments to its own Marketplace](https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments), a fourth major cloud vendor shipping production x402 infrastructure. A monthly retrospective miss — ["3DGameAgentBench"](https://arxiv.org/abs/2612.41291), which held HF's #1 trending-papers slot for two days — was queued to the [watchlist](TRENDS.md#observation_queue).
 
 ## ⭐ Pinned topics
 
@@ -20,7 +20,7 @@ Tracks AI-ecosystem trends (research + engineering) and curates a study shelf fo
 
 ## Trends
 
-🌱 3 · 📈 12 · 🚀 0 · 🌊 0 · 🏔 7 · 📉 0 · 💤 2
+🌱 4 · 📈 12 · 🚀 0 · 🌊 0 · 🏔 7 · 📉 0 · 💤 1
 
 | trend | stage | latest signal |
 |---|---|---|
@@ -39,6 +39,7 @@ Tracks AI-ecosystem trends (research + engineering) and curates a study shelf fo
 | ⭐ [Latent-space communication](TRENDS.md#id-latent-comm-010-latent-space-communication-between-models-cache-to-cache-latent-collaboration) | 🌱 emerging | [2026-12-28](https://arxiv.org/abs/2612.27098) |
 | [Dense credit assignment for agentic RL](TRENDS.md#id-agentic-rl-credit-017-dense-credit-assignment-and-process-supervision-for-long-horizon-agentic-rl-beyond-sparse-outcome-rewards) | 🌱 emerging | [2026-12-25](https://arxiv.org/html/2612.42394v1) |
 | [Deployment-grounded agent eval](TRENDS.md#id-agent-eval-014-deployment-grounded-agent-evaluation-long-horizon-real-session-benchmarks-beyond-static-leaderboards) | 🌱 emerging | [2026-12-16](https://arxiv.org/abs/2612.27331) |
+| [Agent payments (x402)](TRENDS.md#id-agent-payments-023-agent-payments-http-402-based-machine-to-machine-micropayment-infrastructure) | 🌱 emerging | [2026-12-16](https://cresearch.jp/en/themes/agentic-economy) |
 | [Open-weight frontier MoE wave](TRENDS.md#id-open-weight-003-open-weight-wave-frontier-scale-moe-released-at-high-cadence-across-labs) | 🏔 mainstreaming | [2026-12-31](https://river.ai/river-1-base) |
 | [Agent security: architectural turn](TRENDS.md#id-agent-security-004-agent-security-formal-limits-of-prompt-injection-defenses-and-the-architectural-turn) | 🏔 mainstreaming | [2026-12-29](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) |
 | [Prefill/decode disaggregation](TRENDS.md#id-pd-disagg-002-prefilldecode-disaggregation-as-the-standard-llm-serving-architecture) | 🏔 mainstreaming | [2026-12-28](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling) |
@@ -47,7 +48,6 @@ Tracks AI-ecosystem trends (research + engineering) and curates a study shelf fo
 | [AI agents doing open-ended research](TRENDS.md#id-agentic-ai-research-019-ai-agents-conducting-open-ended-aiscientific-research-measuring-and-building-for-autonomous-discovery) | 🏔 mainstreaming | [2026-12-23](https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/) |
 | [Decision models](TRENDS.md#id-decision-models-024-system-1-decision-models-single-forward-pass-calibrated-classifiers-as-a-distinct-benchmarked-model-category) | 🏔 mainstreaming | [2026-12-21](https://vllm.ai/blog/2026-12-21-vllm-sr-recipes) |
 | [VLM-scaffolded embodied navigation](TRENDS.md#id-embodied-nav-021-vlm-scaffolded-generalist-embodied-navigation-policies) | 💤 dormant | [2026-12-03](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/) |
-| [Agent payments (x402)](TRENDS.md#id-agent-payments-023-agent-payments-http-402-based-machine-to-machine-micropayment-infrastructure) | 💤 dormant | [2026-11-12](https://agenticcommerceatlas.com/examples/brave-search-api-x402) |
 
 ## Worth studying
 
@@ -74,4 +74,4 @@ Unverified intake, not evidence — link only, no individuals named:
 
 ## Output map
 
-[Full ledger](TRENDS.md) · [watchlist (~11 items)](TRENDS.md#observation_queue) · [reports](reports/) ([latest daily](reports/2027-01-01.md)) · weekly: [latest](reports/weekly/2026-W52.md) · [agent guide](AGENTS.md) · [sources registry](SOURCES.md)
+[Full ledger](TRENDS.md) · [watchlist (~15 items)](TRENDS.md#observation_queue) · [reports](reports/) ([latest daily](reports/2027-01-01.md)) · weekly: [latest](reports/weekly/2026-W53.md) · [agent guide](AGENTS.md) · [sources registry](SOURCES.md)
